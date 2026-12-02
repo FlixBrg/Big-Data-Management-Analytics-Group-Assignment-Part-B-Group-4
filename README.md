@@ -5,20 +5,23 @@ This repository contains the data preparation, exploratory analysis, modelling s
 The repository is structured the following way:
 
 ├── Code scripts/
-│   ├── download_train_data.py
-│   ├── combine_trains.py
-│   ├── download_weather_data.py
-│   ├── prepare_data.py
-│   ├── train_models.py
-│   ├── plot_figure2.py
-│   ├── test_extra_models.py
-│   ├── graphs.py
-│   └── plot_roc_scenarios.py
+    ├── ablation.py
+    ├── combine_trains.py
+    ├── download_train_data.py
+    ├── download_weather_data.py
+    ├── graphs.py
+    ├── plot_figure2.py
+    ├── plot_roc_comparison_A_vs_B.py
+    ├── plot_roc_scenarios.py
+    ├── prepare_data.py
+    ├── python compare_scenarios.py
+    ├── prepare_data.py
+    └── train_models.py
 ├── Datasets/
-│   ├── stations-2023-09.csv
-│   ├── knmi_stations.csv
-│   ├── disruptions_2017_2025.csv
-│   └── modeling_dataset_2017_2025.csv
+    ├── disruptions_2017_2025.csv
+    ├── knmi_stations.csv
+    ├── modeling_dataset_2017_2025.csv
+    └── stations-2023-09.csv
 └── README.md
 
 > Note on local/raw files: Raw yearly disruption CSVs, 'knmi_hourly_weather_2017_2025.csv' (kept locally due to file size), and intermediate raw folders can be downloaded or reproduced locally using the scripts in 'Code scripts/'.
